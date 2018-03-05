@@ -11,8 +11,10 @@ sudo apt-get install lcov
 # Steps to generate test coverage results
 
 * Step 1: build your project with the following cmake option
+    * if .cpp files use CXX_FLAGS, else if C files use C_FLAGS
 ````
--DCMAKE_CXX_FLAGS="-Wall -fprofile-arcs -ftest-coverage"
+        -DCMAKE_CXX_FLAGS="-Wall -fprofile-arcs -ftest-coverage"
+        -DCMAKE_C_FLAGS="-Wall -fprofile-arcs -ftest-coverage"
 ````
 
 * Step 2: Run all your tests and generate test data with following command 
