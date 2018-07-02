@@ -19,8 +19,8 @@ sudo apt-get install lcov
 
 * Step 2: Run all your tests and generate test data with following command 
 > Step A: Run test on the project which was built with cmake cxx flags
->> Step B: Once the test run is complete and validate your results. 
->>> Step C: Run the below command
+> Step B: Once the test run is complete and validate your results. 
+> Step C: Run the below command
 ````
 lcov --capture --directory ../FOLDER-WHERE-YOUR-PROJECT-OBJ-FILES-ARE-LOCATED/ --output-file OUTPUT_FILE_NAME.info
 ````
