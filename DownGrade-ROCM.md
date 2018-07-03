@@ -84,5 +84,5 @@ Expect to see:
 ````
 compute-firmware/now 1.7.17 all [installed,local]
 
-rock-dkms/now 1.7.137-ubuntu all [installed,local]
+rock-dkms/now 1.7.148-ubuntu all [installed,local]
 ````
