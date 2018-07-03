@@ -80,7 +80,7 @@ amdkcl                 24576  3 amdttm,amdgpu,amdkfd
 ````
 apt --installed list | grep -E 'rock|compute-firmware'
 ````
-# Expect to see:
+Expect to see:
 ````
 compute-firmware/now 1.7.17 all [installed,local]
 
