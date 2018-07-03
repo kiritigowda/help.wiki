@@ -36,6 +36,8 @@ Inference Engine
 
 * 1. Install kernel 4.13 and reboot: 
 ````
+sudo apt update
+sudo apt upgrade
 sudo apt update && sudo apt install linux-headers-4.13.0-32-generic linux-image-4.13.0-32-generic linux-image-extra-4.13.0-32-generic linux-signed-image-4.13.0-32-generic
 sudo reboot 
 ````
